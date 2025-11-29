@@ -1,0 +1,6 @@
+placeTower(Vector3.new(3.140, 1.000, 3.457), "Shotgunner", 300)
+placeTower(Vector3.new(-3.003, 1.000, 2.771), "Shotgunner", 300)
+placeTower(Vector3.new(-2.737, 1.000, -3.250), "Shotgunner", 300)
+placeTower(Vector3.new(2.962, 1.000, -2.676), "Shotgunner", 300)
+placeTower(Vector3.new(-5.457, 1.000, -3.581), "Electroshocker", 725)
+placeTower(Vector3.new(2.885, 1.000, 2.696), "Shotgunner", 300)
